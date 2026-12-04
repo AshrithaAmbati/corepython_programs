@@ -1,0 +1,12 @@
+7 lines processed
+4 lines cleaned
+3 lines error
+1070 lines processed
+travel
+ -> 200
+shopping
+ -> 300
+food
+ -> 120
+electronics
+ -> 450
